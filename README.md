@@ -1,6 +1,10 @@
 # Om Solanki — Portfolio
 
-A soft-grey personal portfolio built with React 18, Vite, CSS, and Lucide icons. Features a seven-link section-aware header, a portfolio overview, selected work with expandable details and filters, an experiment Lab, a dedicated toolkit with example projects, research interests, education, experience, a résumé link, and a contact form with FAQs.
+Om Solanki’s portfolio brings together machine-learning experiments, software projects, education and experience. Visitors can filter the project collection by subject, expand a project to inspect its work, and open available demos or source repositories.
+
+**[Browse the portfolio](https://my-portfolio-five-pi-51.vercel.app/)** · [Project catalogue](src/data/work.js) · [Profile content](src/data/portfolio.js)
+
+The single-page site uses React and Vite. The Lab section contains experiments, and the toolkit connects technologies with examples of where they were used.
 
 ## Develop and build
 
