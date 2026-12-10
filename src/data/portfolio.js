@@ -103,7 +103,7 @@ export const experience = [
     title: 'AI Intern',
     org: 'sikka.ai',
     period: 'Jul 2026 – Present',
-    detail: 'Developing core machine learning models and computer vision pipelines in an on-site corporate environment.',
+    detail: 'At sikka.ai, I work on machine learning and computer vision in a healthcare setting. The company brings data from dental and other practice management systems into a common format. As part of my data analysis work, I review patient records and explore where a model could help with routine tasks. This has taught me to start with the task a person needs to complete, then consider what a model can contribute and where human review is needed. I completed HIPAA training and apply it when working with confidential patient information.',
   },
   {
     title: 'Tech Team Member',
