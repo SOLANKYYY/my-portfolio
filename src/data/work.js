@@ -75,6 +75,22 @@ export const selectedProjects = [
     tags: ["Python", "MiniLM", "LDA", "Autoencoders"], github: repo("tracelens-sysmon-lab"),
     details: [{label:"Research question",text:"How much structure survives when event embeddings are compressed into a smaller representation?"},{label:"Interactive study",text:"Compare recorded benchmarks, inspect saved projections, and explore the original heuristic labeling rules."},{label:"Limitations",text:"Results are exploratory: full-data fitting and rule-generated labels prevent claims of independent threat-detection performance."}],
   },
+  {
+    title: "GameArena · Hollow House",
+    category: "Web apps",
+    categories: ["Web apps"],
+    art: "gamearena",
+    image: { src: "/projects/gamearena.jpg", alt: "Hollow House tournament arcade sign-in screen", caption: "Interface preview" },
+    description: "A tournament arcade where teams compete across seven games using a shared virtual wallet. Organizers set the round timer and choose which games are open.",
+    tags: ["Next.js", "Team games", "Tournament scoring"],
+    github: repo("GameArena"),
+    demo: "https://gamearena-hollow-house.vercel.app/login",
+    details: [
+      { label: "Team play", text: "Each team starts with 1,000 virtual Arena Coins and plays for the highest balance before time runs out." },
+      { label: "Event controls", text: "The organizer manages team accounts, game availability and the tournament clock." },
+      { label: "Testing", text: "A local load test ran 1,050 games across 50 teams and checked final balances against game results." },
+    ],
+  },
 ];
 export const moreProjects = [
   {
@@ -124,6 +140,54 @@ export const moreProjects = [
       "A collection of coding solutions organized by topic, from arrays and linked lists to trees and dynamic programming. A place to explore approaches, revisit patterns, and strengthen core problem-solving skills.",
     tags: ["Data structures", "Algorithms", "Dynamic programming"],
     github: repo("LeetCode-Solutions"),
+  },
+  {
+    title: "Context Lab",
+    image: { src: "/projects/context.jpg", alt: "Context Lab passage and response comparison", caption: "Interface preview" },
+    demo: "https://context-lab-ashen.vercel.app/",
+    category: "LLM evaluation",
+    description:
+      "Compare 15 recorded Qwen answers to questions about facts and supplied passages. Switch the passage from true to false to see when the model follows the text.",
+    tags: ["Qwen", "Prompt evaluation"],
+    github: repo("context-lab"),
+  },
+  {
+    title: "FrameFlow",
+    image: { src: "/projects/frameflow.jpg", alt: "FrameFlow camera pipeline simulator", caption: "Interface preview" },
+    demo: "https://frameflow-vision-lab.vercel.app/",
+    category: "Computer vision",
+    description:
+      "Adjust the camera rate, frame sampling and worker delay in a browser simulation. The timeline shows which frames are processed and which arrive while the worker is busy.",
+    tags: ["Frame sampling", "Worker scheduling"],
+    github: repo("frameflow-vision-lab"),
+  },
+  {
+    title: "HomeLens",
+    image: { src: "/projects/homelens.jpg", alt: "HomeLens housing regression dashboard", caption: "Interface preview" },
+    demo: "https://homelens-housing-lab.vercel.app/",
+    category: "Applied ML",
+    description:
+      "Explore a housing estimate trained on synthetic data. Change one feature at a time to see how it contributes to the linear regression result.",
+    tags: ["Linear regression", "Feature contributions"],
+    github: repo("homelens-housing-lab"),
+  },
+  {
+    title: "TrendScope",
+    image: { src: "/projects/trendscope.jpg", alt: "TrendScope historical price and trend comparison", caption: "Interface preview" },
+    demo: "https://trendscope-market-lab.vercel.app/",
+    category: "Data science",
+    description:
+      "Fit a straight-line trend to historical closing prices and test it on later dates. Explore the fictional sample or import a local CSV.",
+    tags: ["Regression", "Time series", "CSV"],
+    github: repo("trendscope-market-lab"),
+  },
+  {
+    title: "MongoDB Experiments",
+    category: "Database systems",
+    description:
+      "Explore 18 database labs covering document design, indexing, replication, sharding and vector search. Each exercise links to its implementation or recorded results.",
+    tags: ["MongoDB", "Indexing", "Vector search"],
+    github: repo("No_Sql_Mongodb_work"),
   },
 ];
 export const skills = [

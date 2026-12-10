@@ -15,3 +15,13 @@ Captured or retrieved on 2026-10-27. These are original screenshots of SOLANKYYY
 | inboxlens.jpg | https://inboxlens-message-lab.vercel.app/ |
 
 JPEG previews were captured from public pages at 1360 × 900. Signal Desk retains its original repository screenshot. The portfolio adds decorative browser frames using CSS; screenshots are not generated mockups. LungLens is an interface demo with a separate local model workflow; screenshots do not assert model performance.
+
+## Project previews added 2026-12-10
+
+| Asset | Source |
+| --- | --- |
+| gamearena.jpg | https://gamearena-hollow-house.vercel.app/login |
+| context.jpg | https://context-lab-ashen.vercel.app/ |
+| frameflow.jpg | https://frameflow-vision-lab.vercel.app/ |
+| homelens.jpg | https://homelens-housing-lab.vercel.app/ |
+| trendscope.jpg | https://trendscope-market-lab.vercel.app/ |
