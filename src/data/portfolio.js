@@ -26,9 +26,9 @@ export const profile = {
 export const education = [
   {
     institution: 'Jain University, Bengaluru',
-    degree: 'B.Tech in CS & AIML',
+    degree: 'B.Tech in Computer Science and Engineering (AI & ML)',
     period: '2024–Present',
-    detail: 'Current Academic Standing:',
+    focus: 'My studies combine algorithms and database systems with natural language processing, computer vision and IoT. In ReGenX, I brought those areas together by working on how a sensor reading becomes a nurse-call alert.',
     stat: '8.7 SGPA',
     icon: 'graduation-cap',
   },

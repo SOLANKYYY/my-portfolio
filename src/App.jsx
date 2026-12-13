@@ -397,6 +397,7 @@ export default function App() {
                       <h3>{e.degree}</h3>
                       <p>{e.institution}</p>
                       <small>{e.stat}</small>
+                      {e.focus && <p>{e.focus}</p>}
                     </article>
                   ))}
                 </div>
