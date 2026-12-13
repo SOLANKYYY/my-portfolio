@@ -458,62 +458,52 @@ export default function App() {
             <div className="container section">
               <SectionTitle
                 number="06"
-                label="CONNECTING THE DOTS"
+                label="RESEARCH INTERESTS"
                 title="What keeps me curious."
               >
                 <p>
-                  Three themes running through my work, from the first
-                  experiment to the finished interface.
+                  I’m interested in how models behave when I change the question,
+                  the comparison or the way a result is shown.
                 </p>
               </SectionTitle>
               <div className="focus-grid">
                 <article>
-                  <span>01 / MODELS</span>
-                  <h3>
-                    From prediction
-                    <br />
-                    to understanding.
-                  </h3>
+                  <span>01 / COMPUTER VISION</span>
+                  <h3>Which mistakes does accuracy hide?</h3>
                   <p>
-                    Computer vision becomes more interesting when the output can
-                    be inspected. RetinaBridge and LungLens explore inference,
-                    visual review, and the limits of what a model can tell us.
+                    In LungLens, our CNN correctly classified 7 of 24 benign CT
+                    images. A simpler classifier got 18 right. That gap made me
+                    want to look at errors class by class. Next, I’d like to test
+                    whether it holds when each patient’s scans stay in one split.
                   </p>
-                  <a href="#projects">
-                    Explore the research <ArrowUpRight size={16} />
-                  </a>
-                </article>
-                <article>
-                  <span>02 / EVIDENCE</span>
-                  <h3>
-                    Test the idea.
-                    <br />
-                    Question the result.
-                  </h3>
-                  <p>
-                    AgriLens and TraceLens make experiments visible: shared
-                    inputs, saved outputs, clear comparisons, and honest
-                    evaluation limits. A useful result includes the context
-                    behind it.
-                  </p>
-                  <External href="https://github.com/SOLANKYYY/agrilens-llm-benchmark">
-                    Read the methodology <ArrowUpRight size={16} />
+                  <External href="https://github.com/SOLANKYYY/lunglens#how-the-two-models-performed">
+                    Compare the models <ArrowUpRight size={16} />
                   </External>
                 </article>
                 <article>
-                  <span>03 / SOFTWARE</span>
-                  <h3>
-                    Make complex work
-                    <br />
-                    easier to do.
-                  </h3>
+                  <span>02 / LANGUAGE MODELS</span>
+                  <h3>Can a model report a false claim accurately?</h3>
                   <p>
-                    From household schedules to security reports, I’m interested
-                    in interfaces that organize real tasks. Flat & Fork and
-                    Signal Desk bring data, workflows, and people together.
+                    In Context Lab, I gave Qwen a passage that called Berlin the
+                    capital of France. It answered “Paris” even when I asked which
+                    city the passage named. I’d like to explore how wording affects
+                    a model’s ability to distinguish a fact from a quotation.
                   </p>
-                  <External href="https://github.com/SOLANKYYY/flat-and-fork">
-                    Explore the application <ArrowUpRight size={16} />
+                  <External href="https://github.com/SOLANKYYY/context-lab">
+                    Read the recorded answers <ArrowUpRight size={16} />
+                  </External>
+                </article>
+                <article>
+                  <span>03 / INTERFACE DESIGN</span>
+                  <h3>What helps someone check an answer?</h3>
+                  <p>
+                    Signal Desk links an answer to passages in the original report.
+                    I’d like to compare two designs. One shows a citation beside
+                    the answer. The other shows the supporting text immediately.
+                    Which helps readers spot an unsupported claim more often?
+                  </p>
+                  <External href="https://github.com/SOLANKYYY/signal-desk">
+                    Explore Signal Desk <ArrowUpRight size={16} />
                   </External>
                 </article>
               </div>
