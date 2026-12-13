@@ -109,7 +109,7 @@ export const experience = [
     title: 'Tech Team Member',
     org: 'Turing Club',
     period: 'Feb 2026 – Present',
-    detail: 'Selected as a core team member to drive technical initiatives and manage web development projects for the Department of Computer Science.',
+    detail: 'As a core member of the Turing Club’s technical team, I help manage web projects for the Department of Computer Science. I also work with teammates to develop and deploy AI applications. The most useful lesson has been learning to explain what a model needs as input and what the person building the interface can expect back.',
   },
   {
     title: 'Designer',
