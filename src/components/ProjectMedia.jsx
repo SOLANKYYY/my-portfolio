@@ -29,7 +29,7 @@ export function ProjectPreview({ project, onClose }) {
     {project && <div className="project-preview-content">
       <div className="preview-heading"><div><p className="eyebrow">A CLOSER LOOK / {project.image.caption}</p><h2 id="project-preview-title">{project.title}</h2></div><button type="button" className="preview-close" aria-label="Close project preview" onClick={() => dialogRef.current.close()} autoFocus><X size={23} /></button></div>
       <div className="preview-image-scroll" tabIndex={0} role="region" aria-label={`${project.title} screenshot`}><img src={project.image.src} alt={project.image.alt} /></div>
-      <div className="preview-footer"><p>{project.art === "lung" ? "Screenshot of the interactive research interface; model inference requires the local Python service." : "An actual interface from this project. Explore the source for its approach and scope."}</p><div><a href={project.github} target="_blank" rel="noopener noreferrer"><Github size={16} /> Source</a>{project.demo && <a className="button primary" href={project.demo} target="_blank" rel="noopener noreferrer">Explore demo <ArrowUpRight size={16} /></a>}</div></div>
+      <div className="preview-footer"><p>{project.art === "lung" ? "Research preview. The demo shows model scores for CT images from a research dataset." : "An actual interface from this project. Explore the source for its approach and scope."}</p><div><a href={project.github} target="_blank" rel="noopener noreferrer"><Github size={16} /> Source</a>{project.demo && <a className="button primary" href={project.demo} target="_blank" rel="noopener noreferrer">Explore demo <ArrowUpRight size={16} /></a>}</div></div>
     </div>}
   </dialog>;
 }

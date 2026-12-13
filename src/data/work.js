@@ -61,10 +61,14 @@ export const selectedProjects = [
     image: { src: "/projects/lunglens.jpg", alt: "LungLens scan-review interface for the research demonstration", caption: "Interface preview" },
     art: "lung",
     description:
-      "A lung-screening research interface with a local Python inference pipeline and a synthetic-pattern training baseline. Demonstrates the model workflow; it is not a trained cancer detector.",
-    tags: ["Python", "NumPy", "Model evaluation"],
+      "Our team compared a convolutional neural network with a kernel ridge classifier on the same lung CT images. The demo lets you inspect how the neural network scores each image across three labels.",
+    tags: ["PyTorch", "ONNX Runtime", "Model evaluation"],
     github: repo("lunglens"),
-    details: [{label:"End-to-end workflow",text:"Connects a scan-review interface with a local Python inference API, training scripts, and evaluation output."},{label:"Reproducible baseline",text:"Includes 180 synthetic images with separate training, validation, and test partitions."},{label:"Scope",text:"The included NumPy model recognizes artificial patterns. It does not diagnose cancer or assign a clinical stage."}],
+    details: [
+      { label: "Comparison", text: "We trained both models on 657 images, used 220 for validation and held back 220 for testing." },
+      { label: "Results", text: "On the test images, the kernel ridge classifier reached 85.91% accuracy and the CNN reached 76.36%." },
+      { label: "Limitations", text: "Patient identifiers were unavailable, so related scans could appear in different groups. The experiment measures image classification, and performance on new patients remains unknown." },
+    ],
   },
   {
     title: "TraceLens", category: "Data science", art: "trace",
