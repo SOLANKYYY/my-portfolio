@@ -115,7 +115,7 @@ export const experience = [
     title: 'Designer',
     org: 'The Cognito Club',
     period: 'Mar 2025 – Jul 2025',
-    detail: 'Contributed to creative UI/UX projects, refining user experiences and digital design architectures.',
+    detail: 'I worked on interface design for the Cognito Club. I learned to look at a screen from the perspective of someone opening it for the first time. What catches their eye first? Is the next action clear? Those questions still guide how I use spacing, typography and visual hierarchy in my own applications.',
   },
 ]
 
