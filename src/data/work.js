@@ -19,7 +19,7 @@ export const selectedProjects = [
     title: "Signal Desk",
     category: "Cybersecurity",
     categories: ["Web apps", "Cybersecurity"],
-    image: { src: "/projects/signal-desk.png", alt: "Signal Desk security-report workspace with searchable evidence", caption: "Interface preview" },
+    image: { src: "/projects/signal-desk.png", alt: "Signal Desk sign-in page for the intelligence and database workspace", caption: "Interface preview" },
     art: "signal",
     description:
       "A cyber threat intelligence workspace for exploring security reports, searching PDF evidence, and recording analyst decisions. Makes sources and rule-based assessments easy to inspect.",
@@ -32,7 +32,7 @@ export const selectedProjects = [
     demo: "https://flat-and-fork.vercel.app/",
     category: "Web apps",
     categories: ["Web apps"],
-    image: { src: "/projects/flat-and-fork.jpg", alt: "Flat & Fork shared-household meal planning interface", caption: "Interface preview" },
+    image: { src: "/projects/flat-and-fork.jpg", alt: "Flat & Fork welcome page with a sample household task list", caption: "Interface preview" },
     art: "flat",
     description:
       "A shared-home application for meal planning, voting, kitchen duties, and rotating laundry schedules. Includes resident and cook roles, invitations, and persistent shared data.",
@@ -109,7 +109,7 @@ export const moreProjects = [
   },
   {
     title: "VeraGate",
-    image: { src: "/projects/veragate.jpg", alt: "VeraGate face-recognition lab with adjustable decision thresholds", caption: "Interface preview" },
+    image: { src: "/projects/veragate.jpg", alt: "VeraGate introduction showing a facial landmark illustration and decision thresholds", caption: "Interface preview" },
     demo: "https://veragate-face-lab.vercel.app/",
     category: "Computer vision",
     description:
@@ -147,7 +147,7 @@ export const moreProjects = [
   },
   {
     title: "Context Lab",
-    image: { src: "/projects/context.jpg", alt: "Context Lab passage and response comparison", caption: "Interface preview" },
+    image: { src: "/projects/context.jpg", alt: "Context Lab example comparing a claim about Earth with a factual answer", caption: "Interface preview" },
     demo: "https://context-lab-ashen.vercel.app/",
     category: "LLM evaluation",
     description:
