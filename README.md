@@ -8,19 +8,20 @@ The single-page site uses React and Vite. The Lab section contains experiments, 
 
 ## Python experiments
 
-The [Lab](https://www.solankyy.tech/#lab) lists experiments by task. TraceLens appears in [Featured Projects](https://www.solankyy.tech/#projects). Search accepts the technical titles and the short names shown on the demos.
+The [Lab](https://www.solankyy.tech/#lab) groups experiments by task. The Sysmon study appears in [Featured Projects](https://www.solankyy.tech/#projects).
 
-| Experiment | Demo name |
+| Experiment | Interface |
 | --- | --- |
-| [Crop Classification with Naive Bayes](https://github.com/SOLANKYYY/terrasense-crop-lab) | TerraSense |
-| [Dual-Threshold Face Recognition](https://github.com/SOLANKYYY/veragate-face-lab) | VeraGate |
-| [SMS Spam Detection with TF-IDF](https://github.com/SOLANKYYY/inboxlens-message-lab) | InboxLens |
-| [Heart Rate Recovery with ODEs](https://github.com/SOLANKYYY/Health-Predictive-Analytics-using-ODE-Modeling-Machine-Learning) | Pulse Lab |
-| [LLM Factuality and Attribution](https://github.com/SOLANKYYY/context-lab) | Context Lab |
-| [Video Frame Sampling and Scheduling](https://github.com/SOLANKYYY/frameflow-vision-lab) | FrameFlow |
-| [Housing Price Regression](https://github.com/SOLANKYYY/homelens-housing-lab) | HomeLens |
-| [Price Trend Analysis with OLS](https://github.com/SOLANKYYY/trendscope-market-lab) | TrendScope |
-| [TraceLens · CTI Dimensionality Reduction for Sysmon Events](https://github.com/SOLANKYYY/tracelens-sysmon-lab) | TraceLens |
+| [Crop Classification with Naive Bayes](https://github.com/SOLANKYYY/naive-bayes-crop-classification) | [Open demo](https://terrasense-crop-lab.vercel.app/) |
+| [Dual-Threshold Face Recognition](https://github.com/SOLANKYYY/dual-threshold-face-recognition) | [Open demo](https://veragate-face-lab.vercel.app/) |
+| [SMS Spam Detection with TF-IDF](https://github.com/SOLANKYYY/tfidf-sms-spam-classification) | [Open demo](https://inboxlens-message-lab.vercel.app/) |
+| [Heart Rate Recovery with ODEs](https://github.com/SOLANKYYY/heart-rate-recovery-ode-ml) | [Open demo](https://solankyyy-pulse-lab.vercel.app/) |
+| [LLM Factuality and Attribution](https://github.com/SOLANKYYY/llm-factuality-and-attribution) | [Open demo](https://context-lab-ashen.vercel.app/) |
+| [Video Frame Sampling and Scheduling](https://github.com/SOLANKYYY/video-frame-sampling-and-scheduling) | [Open demo](https://frameflow-vision-lab.vercel.app/) |
+| [Housing Price Regression](https://github.com/SOLANKYYY/housing-price-regression) | [Open demo](https://homelens-housing-lab.vercel.app/) |
+| [Price Trend Analysis with OLS](https://github.com/SOLANKYYY/ols-price-trend-analysis) | [Open demo](https://trendscope-market-lab.vercel.app/) |
+| [CTI Dimensionality Reduction for Sysmon Events](https://github.com/SOLANKYYY/cti-sysmon-dimensionality-reduction) | [Open demo](https://tracelens-sysmon-lab.vercel.app/) |
+
 
 ## Develop and build
 
@@ -68,7 +69,7 @@ The selected design uses soft-grey surfaces, white cards, graphite text and rest
 
 ## Project browsing
 
-Seven filters (All, AI & ML, Computer vision, LLMs, Web apps, Cybersecurity, Data science) support projects with overlapping subjects. Keyword search covers titles, descriptions, categories, and technologies, with result counts and an empty-state reset. Six featured screenshots and three Lab previews can be enlarged with keyboard-accessible native dialogs. Public demos are linked where checked; Signal Desk keeps its source link because its deployment was inaccessible during verification.
+Seven filters (All, AI & ML, Computer vision, LLMs, Web apps, Cybersecurity, Data science) support projects with overlapping subjects. Keyword search covers titles, descriptions, categories, and technologies, with result counts and an empty-state reset. Six featured screenshots and eight Lab previews can be enlarged with keyboard-accessible native dialogs. Public demos are linked where checked; Signal Desk keeps its source link because its deployment was inaccessible during verification.
 
 ## Header and phone layout
 
