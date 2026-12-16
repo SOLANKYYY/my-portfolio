@@ -71,12 +71,12 @@ export const selectedProjects = [
     ],
   },
   {
-    title: "TraceLens", category: "CTI · Dimensionality Reduction", alias: "CTI Dimensionality Reduction for Sysmon Events", art: "trace",
+    title: "CTI Dimensionality Reduction for Sysmon Events", category: "Cybersecurity", art: "trace",
     demo: "https://tracelens-sysmon-lab.vercel.app/",
     categories: ["AI & ML", "Cybersecurity", "Data science"],
-    image: { src: "/projects/tracelens.jpg", alt: "TraceLens Sysmon research dashboard with model comparison and projections", caption: "Interface preview" },
+    image: { src: "/projects/cti-sysmon-dimensionality-reduction.jpg", alt: "Sysmon research dashboard with model comparison and projections", caption: "Interface preview" },
     description: "Compare linear discriminant analysis (LDA) and autoencoders for cyber threat intelligence (CTI). Explore how reducing 384-dimensional Sysmon embeddings to 2, 10 or 50 dimensions affects classification.",
-    tags: ["Python", "MiniLM", "LDA", "Autoencoders"], github: repo("tracelens-sysmon-lab"),
+    tags: ["Python", "MiniLM", "LDA", "Autoencoders"], github: repo("cti-sysmon-dimensionality-reduction"),
     details: [{label:"Research question",text:"How much structure survives when event embeddings are compressed into a smaller representation?"},{label:"Interactive study",text:"Compare recorded benchmarks, inspect saved projections, and explore the original heuristic labeling rules."},{label:"Limitations",text:"Results are exploratory: full-data fitting and rule-generated labels prevent claims of independent threat-detection performance."}],
   },
   {
@@ -99,46 +99,44 @@ export const selectedProjects = [
 export const moreProjects = [
   {
     title: "Crop Classification with Naive Bayes",
-    alias: "TerraSense",
-    image: { src: "/projects/terrasense.jpg", alt: "TerraSense crop-classification lab with soil and climate inputs", caption: "Interface preview" },
+    image: { src: "/projects/naive-bayes-crop-classification.jpg", alt: "crop-classification lab with soil and climate inputs", caption: "Interface preview" },
     demo: "https://terrasense-crop-lab.vercel.app/",
     category: "Applied ML",
     description:
       "Compare a Gaussian Naive Bayes classifier with two other models using the same soil and climate measurements. Change one input to see how the predicted crop changes.",
     tags: ["Python", "Scikit-learn", "Browser inference"],
-    github: repo("terrasense-crop-lab"),
+    github: repo("naive-bayes-crop-classification"),
   },
   {
     title: "Dual-Threshold Face Recognition",
-    alias: "VeraGate",
-    image: { src: "/projects/veragate.jpg", alt: "VeraGate introduction showing a facial landmark illustration and decision thresholds", caption: "Interface preview" },
+    image: { src: "/projects/dual-threshold-face-recognition.jpg", alt: "introduction showing a facial landmark illustration and decision thresholds", caption: "Interface preview" },
     demo: "https://veragate-face-lab.vercel.app/",
     category: "Computer vision",
     description:
       "Adjust two distance thresholds to see when an OpenCV face match is accepted, flagged for review or rejected. The browser simulates decisions from the local LBPH pipeline.",
     tags: ["OpenCV", "LBPH", "Decision thresholds"],
-    github: repo("veragate-face-lab"),
+    github: repo("dual-threshold-face-recognition"),
   },
   {
     title: "SMS Spam Detection with TF-IDF",
-    alias: "InboxLens",
-    image: { src: "/projects/inboxlens.jpg", alt: "InboxLens SMS spam-classification interface with token explanations", caption: "Interface preview" },
+    image: { src: "/projects/tfidf-sms-spam-classification.jpg", alt: "SMS spam-classification interface with token explanations", caption: "Interface preview" },
     demo: "https://inboxlens-message-lab.vercel.app/",
     category: "Natural language",
     description:
       "Inspect how individual words affect a multinomial Naive Bayes spam score. The classifier uses TF-IDF features and runs locally in the browser.",
     tags: ["TF-IDF", "Naive Bayes", "JavaScript"],
-    github: repo("inboxlens-message-lab"),
+    github: repo("tfidf-sms-spam-classification"),
   },
   {
     title: "Heart Rate Recovery with ODEs",
-    alias: "Pulse Lab",
+    image: { src: "/projects/heart-rate-recovery-ode-ml.jpg", alt: "Heart rate recovery curve and simulation controls", caption: "Interface preview" },
+    demo: "https://solankyyy-pulse-lab.vercel.app/",
     category: "Health Predictive Analytics",
     description:
       "Simulate heart rate during exercise and recovery with ordinary differential equations. A separate logistic regression experiment studies synthetic health records.",
     tags: ["Python", "SciPy", "ODE modeling"],
     github: repo(
-      "Health-Predictive-Analytics-using-ODE-Modeling-Machine-Learning",
+      "heart-rate-recovery-ode-ml",
     ),
   },
   {
@@ -151,47 +149,43 @@ export const moreProjects = [
   },
   {
     title: "LLM Factuality and Attribution",
-    alias: "Context Lab",
-    image: { src: "/projects/context.jpg", alt: "Context Lab example comparing a claim about Earth with a factual answer", caption: "Interface preview" },
+    image: { src: "/projects/llm-factuality-and-attribution.jpg", alt: "example comparing a claim about Earth with a factual answer", caption: "Interface preview" },
     demo: "https://context-lab-ashen.vercel.app/",
     category: "LLM evaluation",
     description:
       "Compare 15 recorded Qwen responses. When a passage contains a false claim, can the model report what it says and still answer a factual question correctly?",
     tags: ["Qwen", "Prompt evaluation"],
-    github: repo("context-lab"),
+    github: repo("llm-factuality-and-attribution"),
   },
   {
     title: "Video Frame Sampling and Scheduling",
-    alias: "FrameFlow",
-    image: { src: "/projects/frameflow.jpg", alt: "FrameFlow camera pipeline simulator", caption: "Interface preview" },
+    image: { src: "/projects/video-frame-sampling-and-scheduling.jpg", alt: "camera pipeline simulator", caption: "Interface preview" },
     demo: "https://frameflow-vision-lab.vercel.app/",
     category: "Computer vision",
     description:
       "Simulate a camera feeding frames to a busy worker. Adjust capture rate, sampling interval and processing delay to see which frames are processed or skipped.",
     tags: ["Frame sampling", "Worker scheduling"],
-    github: repo("frameflow-vision-lab"),
+    github: repo("video-frame-sampling-and-scheduling"),
   },
   {
     title: "Housing Price Regression",
-    alias: "HomeLens",
-    image: { src: "/projects/homelens.jpg", alt: "HomeLens housing regression dashboard", caption: "Interface preview" },
+    image: { src: "/projects/housing-price-regression.jpg", alt: "housing regression dashboard", caption: "Interface preview" },
     demo: "https://homelens-housing-lab.vercel.app/",
     category: "Applied ML",
     description:
       "Break a linear regression estimate into individual feature contributions. Change one input at a time on a synthetic housing dataset.",
     tags: ["Linear regression", "Feature contributions"],
-    github: repo("homelens-housing-lab"),
+    github: repo("housing-price-regression"),
   },
   {
     title: "Price Trend Analysis with OLS",
-    alias: "TrendScope",
-    image: { src: "/projects/trendscope.jpg", alt: "TrendScope historical price and trend comparison", caption: "Interface preview" },
+    image: { src: "/projects/ols-price-trend-analysis.jpg", alt: "historical price and trend comparison", caption: "Interface preview" },
     demo: "https://trendscope-market-lab.vercel.app/",
     category: "Data science",
     description:
       "Fit an ordinary least squares trend to historical closing prices and measure its error on later dates. Use the fictional series or import a CSV.",
     tags: ["Regression", "Time series", "CSV"],
-    github: repo("trendscope-market-lab"),
+    github: repo("ols-price-trend-analysis"),
   },
   {
     title: "MongoDB Experiments",
