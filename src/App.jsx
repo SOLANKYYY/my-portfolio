@@ -248,7 +248,7 @@ export default function App() {
   const searchTerm = query.trim().toLowerCase();
   const shown = selectedProjects.filter((project) => {
     const matchesCategory = filter === "All" || project.categories.includes(filter);
-    const searchable = [project.title, project.alias, project.category, project.description, ...project.tags, ...project.categories].join(" ").toLowerCase();
+    const searchable = [project.title, project.category, project.description, ...project.tags, ...project.categories].join(" ").toLowerCase();
     return matchesCategory && (!searchTerm || searchable.includes(searchTerm));
   });
   function resetProjects() {
