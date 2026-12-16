@@ -6,6 +6,22 @@ Om Solanki’s portfolio brings together machine-learning experiments, software 
 
 The single-page site uses React and Vite. The Lab section contains experiments, and the toolkit connects technologies with examples of where they were used.
 
+## Python experiments
+
+The [Lab](https://www.solankyy.tech/#lab) lists experiments by task. TraceLens appears in [Featured Projects](https://www.solankyy.tech/#projects). Search accepts the technical titles and the short names shown on the demos.
+
+| Experiment | Demo name |
+| --- | --- |
+| [Crop Classification with Naive Bayes](https://github.com/SOLANKYYY/terrasense-crop-lab) | TerraSense |
+| [Dual-Threshold Face Recognition](https://github.com/SOLANKYYY/veragate-face-lab) | VeraGate |
+| [SMS Spam Detection with TF-IDF](https://github.com/SOLANKYYY/inboxlens-message-lab) | InboxLens |
+| [Heart Rate Recovery with ODEs](https://github.com/SOLANKYYY/Health-Predictive-Analytics-using-ODE-Modeling-Machine-Learning) | Pulse Lab |
+| [LLM Factuality and Attribution](https://github.com/SOLANKYYY/context-lab) | Context Lab |
+| [Video Frame Sampling and Scheduling](https://github.com/SOLANKYYY/frameflow-vision-lab) | FrameFlow |
+| [Housing Price Regression](https://github.com/SOLANKYYY/homelens-housing-lab) | HomeLens |
+| [Price Trend Analysis with OLS](https://github.com/SOLANKYYY/trendscope-market-lab) | TrendScope |
+| [TraceLens · CTI Dimensionality Reduction for Sysmon Events](https://github.com/SOLANKYYY/tracelens-sysmon-lab) | TraceLens |
+
 ## Develop and build
 
 ```sh
