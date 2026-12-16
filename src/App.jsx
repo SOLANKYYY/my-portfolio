@@ -248,7 +248,7 @@ export default function App() {
   const searchTerm = query.trim().toLowerCase();
   const shown = selectedProjects.filter((project) => {
     const matchesCategory = filter === "All" || project.categories.includes(filter);
-    const searchable = [project.title, project.description, ...project.tags, ...project.categories].join(" ").toLowerCase();
+    const searchable = [project.title, project.alias, project.category, project.description, ...project.tags, ...project.categories].join(" ").toLowerCase();
     return matchesCategory && (!searchTerm || searchable.includes(searchTerm));
   });
   function resetProjects() {
@@ -484,7 +484,7 @@ export default function App() {
                   <span>02 / LANGUAGE MODELS</span>
                   <h3>Can a model report a false claim accurately?</h3>
                   <p>
-                    In Context Lab, I gave Qwen a passage that called Berlin the
+                    In my LLM factuality and attribution experiment, I gave Qwen a passage that called Berlin the
                     capital of France. It answered “Paris” even when I asked which
                     city the passage named. I’d like to explore how wording affects
                     a model’s ability to distinguish a fact from a quotation.

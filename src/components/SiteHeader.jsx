@@ -23,7 +23,7 @@ export default function SiteHeader({ links, activeSection, disabled, onPreview }
   const isOpen = panel !== null;
   const term = search.trim().toLowerCase();
   const sectionResults = links.filter(([label, id]) => !term || `${label} ${descriptions[id][0]}`.toLowerCase().includes(term));
-  const projectResults = projects.filter(p => term && `${p.title} ${p.description} ${p.category} ${(p.categories || []).join(" ")} ${p.tags.join(" ")}`.toLowerCase().includes(term));
+  const projectResults = projects.filter(p => term && `${p.title} ${p.alias || ""} ${p.description} ${p.category} ${(p.categories || []).join(" ")} ${p.tags.join(" ")}`.toLowerCase().includes(term));
 
   useEffect(() => {
     if (!isOpen) return;
